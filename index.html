@@ -3,18 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>متجر Mntzer</title>
+    <title>متجر منتظر | Mntzer Store</title>
     <style>
-        body { font-family: -apple-system, sans-serif; background-color: #f2f2f7; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; }
-        .container { background-color: white; padding: 30px; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; width: 85%; max-width: 400px; }
-        .install-btn { background-color: #007aff; color: white; text-decoration: none; padding: 15px 40px; border-radius: 12px; font-weight: bold; display: inline-block; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        header {
+            background-color: #1c1e21;
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .app-card {
+            background: white;
+            border-radius: 20px;
+            width: 280px;
+            padding: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .app-card:hover {
+            transform: translateY(-5px);
+        }
+        .app-icon {
+            width: 100px;
+            height: 100px;
+            border-radius: 22%;
+            margin-bottom: 15px;
+            object-fit: cover;
+            border: 1px solid #eee;
+        }
+        h3 { margin: 10px 0 5px; color: #333; }
+        p { color: #777; font-size: 14px; margin-bottom: 20px; }
+        
+        .btn {
+            display: block;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            transition: opacity 0.2s;
+        }
+        .btn:active { opacity: 0.7; }
+        
+        /* زر الأيفون */
+        .ios-btn {
+            background-color: #000;
+            color: white;
+        }
+        /* زر الأندرويد */
+        .android-btn {
+            background-color: #3DDC84;
+            color: #000;
+        }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>متجر Mntzer الخاص</h1>
-        <p>انقر أدناه لتثبيت التطبيق</p>
-        <a href="itms-services://?action=download-manifest&url=https://mntzer172.github.io/Mntzer-store/manifest.plist" class="install-btn">تثبيت التطبيق</a>
+
+<header>
+    <h1>متجر منتظر للملفات المعدلة</h1>
+    <p>تطبيقات iPhone (IPA) و Android (APK)</p>
+</header>
+
+<div class="container">
+
+    <div class="app-card">
+        <img src="https://via.placeholder.com/100" alt="App Icon" class="app-icon">
+        <h3>اسم التطبيق هنا</h3>
+        <p>وصف قصير عن التطبيق ومميزاته</p>
+        
+        <a href="itms-services://?action=download-manifest&url=رابط_ملف_الplist" class="btn ios-btn">تثبيت للايفون IPA</a>
+        <a href="رابط_ملف_الأندرويد_هنا" class="btn android-btn">تحميل للأندرويد APK</a>
     </div>
+
+    <div class="app-card">
+        <img src="https://via.placeholder.com/100" alt="App Icon" class="app-icon">
+        <h3>تطبيق قريباً</h3>
+        <p>سيتم إضافة الروابط قريباً</p>
+        <a href="#" class="btn ios-btn" style="background-color: #ccc; pointer-events: none;">غير متوفر</a>
+        <a href="#" class="btn android-btn" style="background-color: #ccc; pointer-events: none;">غير متوفر</a>
+    </div>
+
+</div>
+
+<footer>
+    <p style="margin-top: 50px;">تم التطوير بواسطة منتظر</p>
+</footer>
+
 </body>
 </html>
